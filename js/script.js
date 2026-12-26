@@ -92,7 +92,7 @@ function draw() {
     var on = !!cart[el.id];
     el.classList.toggle('sel', on);
     var b = el.querySelector('button');
-    b.textContent = on ? '✓ Added · Remove' : 'Add to Cart';
+    b.textContent = on ? '✓ Added · Remove' : 'Add';
     b.classList.toggle('o', !on)
   });
 }
